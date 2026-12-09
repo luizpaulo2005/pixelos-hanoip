@@ -5,5 +5,5 @@
   <project path="device/motorola/hanoip" name="android_device_motorola_hanoip" remote="luiz" revision="seventeen" />
   <project path="vendor/motorola/hanoip" name="android_vendor_motorola_hanoip" remote="luiz" revision="seventeen" />
   <project path="kernel/motorola/sm6150" name="android_kernel_motorola_sm6150" remote="jonash" revision="17.0" clone-depth="1" />
-  <project path="hardware/motorola" name="android_hardware_motorola" remote="jonash" revision="17.0" />
+  <project path="hardware/motorola" name="PixelOS-AOSP/android_hardware_motorola" remote="github" />
 </manifest>
