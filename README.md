@@ -9,7 +9,7 @@ PixelOS is an AOSP-based custom ROM that brings the Pixel look and features, wit
 | | |
 |---|---|
 | **Device** | Motorola Moto G60 (hanoip) |
-| **Android** | 17 (security patch 2026-11-01) |
+| **Android** | 17 (security patch 2026-12-01) |
 | **Kernel** | Linux 4.14 |
 | **Based on** | PixelOS 17 and jonashofficial's (formerly PianoDev0) hanoip sources |
 | **Build type** | user, signed with private release keys |
@@ -55,21 +55,6 @@ PixelOS is an AOSP-based custom ROM that brings the Pixel look and features, wit
 
 Please report other issues with logs.
 
-## Backup (Seedvault)
-
-Starting with the December 2026 builds, Seedvault is included and set as the
-default backup transport (after a clean install).
-After you sign in to a Google account, Google Play Services replaces the
-**Settings → System → Backup** entry with Google One, so that entry no longer
-opens Seedvault. Open Seedvault in one of these ways:
-
-- With an activity launcher app (e.g. *Activity Launcher*): Settings →
-  `com.android.settings.backup.UserBackupSettingsActivity`
-- Over adb: `adb shell am start -n com.android.settings/.backup.UserBackupSettingsActivity`
-
-Only one backup transport is active at a time. To switch back to Google backup:
-`adb shell bmgr transport com.google.android.gms/.backup.BackupTransportService`
-
 ## Installation
 
 Clean install, also required when coming from PixelOS 16. Your bootloader must be unlocked. **This wipes all your data.**
@@ -106,14 +91,15 @@ From a previous PixelOS 17 build of this ROM: Recovery > **Apply update > Apply 
 
 ## Previous builds
 
+- PixelOS 17.0-20261125: [GitHub release](https://github.com/luizpaulo2005/pixelos-hanoip/releases/tag/17.0-20261125), zip in the SourceForge `17/` folder
 - PixelOS 16.2: [GitHub release](https://github.com/luizpaulo2005/pixelos-hanoip/releases/tag/16.2-20261102), zip in the SourceForge `16/` folder, [XDA thread](https://xdaforums.com/t/rom-16-unofficial-pixelos-16-for-motorola-moto-g60-hanoip.4807454/)
 
 ## Sources
 
-- Device tree: [luizpaulo2005/android_device_motorola_hanoip](https://github.com/luizpaulo2005/android_device_motorola_hanoip/tree/pixelos-17)
-- Vendor: [luizpaulo2005/android_vendor_motorola_hanoip](https://github.com/luizpaulo2005/android_vendor_motorola_hanoip/tree/pixelos-17)
+- Device tree: [luizpaulo2005/android_device_motorola_hanoip](https://github.com/luizpaulo2005/android_device_motorola_hanoip/tree/seventeen)
+- Vendor: [luizpaulo2005/android_vendor_motorola_hanoip](https://github.com/luizpaulo2005/android_vendor_motorola_hanoip/tree/seventeen)
 - Kernel: [jonashofficial/android_kernel_motorola_sm6150](https://github.com/jonashofficial/android_kernel_motorola_sm6150/tree/17.0)
-- Motorola hardware (Dolby): [jonashofficial/android_hardware_motorola](https://github.com/jonashofficial/android_hardware_motorola/tree/17.0)
+- Motorola hardware: [PixelOS-AOSP/android_hardware_motorola](https://github.com/PixelOS-AOSP/android_hardware_motorola/tree/seventeen)
 - Local manifest: [hanoip.xml](hanoip.xml)
 - PixelOS: [PixelOS-AOSP](https://github.com/PixelOS-AOSP)
 
